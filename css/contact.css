@@ -1,0 +1,121 @@
+@import url("./styles.css");
+
+a {
+  text-decoration: none;
+  color: var(--accentColor);
+}
+
+html {
+  color: var(--accentColor);
+}
+header {
+  border-bottom: 1.6px solid var(--accentColor);
+}
+
+.page-badge {
+  border: 1.6px solid var(--accentColor);
+}
+
+.btn {
+  a {
+    padding: 0;
+  }
+  &.primary {
+    border: 1.6px solid var(--accentColor);
+  }
+  &.secondary {
+    border: 1.6px dashed var(--accentColor);
+  }
+}
+
+.contact-fml {
+  padding-right: 50vh;
+}
+
+form {
+  justify-content: start;
+  align-items: flex-start;
+  div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+    @media (max-width: 1150px) {
+      flex-direction: column;
+      min-width: 342px;
+    }
+    label {
+      padding: 8px 0;
+    }
+  }
+  input {
+    min-height: 40px;
+  }
+  input,
+  textarea {
+    min-width: 342px;
+    background-color: var(--backgroundColor);
+    border: 1.6px solid var(--accentColor);
+    color: var(--accentColor);
+    font-family: "JetBrains Mono";
+    font-size: 14px;
+    padding: 8px 8px;
+    resize: none;
+    &::placeholder {
+      font-family: "VT323";
+      color: var(--accentColor);
+      opacity: 0.6;
+    }
+  }
+  button {
+    font-family: "VT323";
+    background-color: var(--backgroundColor);
+    border: none;
+    width: 100%;
+    min-width: 342px;
+    a {
+      padding: 8px 16px;
+      align-items: center;
+      gap: 16px;
+      align-self: stretch;
+      min-width: 342px;
+    }
+  }
+}
+
+.email-info {
+  border-bottom: 1px dashed var(--accentColor);
+  padding-bottom: 16px;
+  p {
+    font-family: "VT323";
+    font-size: 16px;
+    opacity: 0.6;
+  }
+}
+
+.detail p {
+  font-family: "VT323";
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+nav ul li {
+  a {
+    color: var(--accentColor);
+    border: 1.6px solid var(--accentColor);
+  }
+
+  &:nth-child(1) a {
+    color: var(--accentColor);
+    background-color: var(--backgroundColor);
+  }
+  &:nth-child(2) a {
+    background-color: var(--backgroundColor);
+  }
+  &:nth-child(3) a {
+    background-color: var(--backgroundColor);
+  }
+  &:nth-child(4) a {
+    background-color: var(--backgroundColor);
+  }
+}

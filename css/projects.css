@@ -1,0 +1,55 @@
+@import "./styles.css";
+
+.page-badge-wrapper {
+  gap: 16px;
+  .btn {
+    min-width: 180px;
+  }
+  @media (max-width: 600px) {
+    flex-direction: column;
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+.tag {
+  margin-bottom: 8px;
+  cursor: pointer;
+  background-color: var(--backgroundColor);
+}
+
+#projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(342px, 1fr));
+  gap: 16px;
+  @media (max-width: 600px) {
+    gap: 8px;
+  }
+  a {
+    padding: 16px;
+    height: 190px;
+    justify-content: space-between;
+    .project-card {
+      gap: 16px;
+      @media (max-width: 600px) {
+        max-width: 147px;
+        gap: 8px;
+      }
+    }
+    .project-video {
+      position: relative;
+      &::after {
+        content: url("../assets/svg/project-thumb.svg");
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    }
+    video {
+      width: 180px;
+      height: 156px;
+      object-fit: cover;
+    }
+  }
+}

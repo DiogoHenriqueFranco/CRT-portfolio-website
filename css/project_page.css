@@ -1,0 +1,73 @@
+@import url("./styles.css");
+
+:root {
+  --backgroundColor: #1010a8;
+  --border: 1.6px solid var(--accentColor);
+  --dashedBorder: 1.6px dashed var(--accentColor);
+}
+
+a {
+  text-decoration: none;
+  color: var(--accentColor);
+}
+
+html {
+  color: var(--accentColor);
+}
+header {
+  border-bottom: var(--border);
+}
+
+.page-badge {
+  border: var(--border);
+}
+
+.btn {
+  &.primary {
+    border: var(--border);
+  }
+  &.secondary {
+    border: var(--dashedBorder);
+  }
+}
+
+.page-info {
+  @media (max-width: 600px) {
+    flex-direction: column;
+  }
+}
+
+.project-media {
+  border: var(--border);
+  padding: 16px;
+  @media (max-width: 600px) {
+    padding: 8px;
+  }
+  .project-video {
+    gap: 16px;
+    @media (max-width: 600px) {
+      gap: 8px;
+    }
+    .main-video {
+      max-width: 100%;
+    }
+    video {
+      width: 100%;
+      max-width: calc(960px / 2);
+      border: var(--border);
+    }
+  }
+}
+
+.tech-desc {
+  padding: 8px 0;
+  border-bottom: var(--border);
+
+  h5 {
+    width: 120px;
+    min-width: 80px;
+  }
+}
+nav ul li a {
+  color: #000;
+}
